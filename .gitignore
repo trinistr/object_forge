@@ -11,3 +11,6 @@
 # remote rubocop configuration
 .rubocop-*
 rubocop-*
+
+# do not lock versions for gems
+Gemfile.lock
