@@ -57,10 +57,10 @@ module ObjectForge
       end
 
       attr_reader default: ObjectForge::attribute
-      attr_reader default_proc: Proc?
+      attr_reader default_proc: (^(Hash[untyped, untyped], Hash::_Key) -> ObjectForge::attribute)?
 
       def initialize
-        : (?ObjectForge::attribute? default_value) ?{ (Hash[untyped, untyped] hash, untyped key) -> ObjectForge::attribute} -> void
+        : (?ObjectForge::attribute? default_value) ?{ (Hash[untyped, untyped] hash, Hash::_Key key) -> ObjectForge::attribute} -> void
       
       def call
         : (forge_target: singleton(Hash), attributes: Hash[Symbol, ObjectForge::attribute], **untyped) -> Hash[Symbol, ObjectForge::attribute]

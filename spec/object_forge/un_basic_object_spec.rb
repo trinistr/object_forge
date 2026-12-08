@@ -81,7 +81,7 @@ RSpec.describe ObjectForge::UnBasicObject do
     end
   end
 
-  # rubocop:disable Style/ClassCheck
+  # rubocop:disable-next Style/ClassCheck
   describe "#kind_of?" do
     it "returns true if the given class is the instance's ancestor" do
       expect(instance.kind_of?(BasicObject)).to be true
@@ -93,7 +93,6 @@ RSpec.describe ObjectForge::UnBasicObject do
       expect(instance.kind_of?(Object)).to be false
     end
   end
-  # rubocop:enable Style/ClassCheck
 
   describe "#respond_to?" do
     it "returns true if a corresponding method exists" do

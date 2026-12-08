@@ -45,7 +45,7 @@ module ObjectForge
       def call(forge_target:, attributes:, **_)
         hash = forge_target[attributes]
         hash.default = @default if @default
-        hash.default_proc = @default_proc if @default_proc
+        hash.default_proc = @default_proc if @default_proc # steep:ignore UnresolvedOverloading
         hash
       end
     end

@@ -73,14 +73,14 @@ RSpec.describe ObjectForge::Molds::StructMold do
               .to raise_error ArgumentError
           end
         else
-          # :nocov:
+          # simplecov:disable
           it "can instantiate structs with unspecified keyword_init" do
             expect(
               mold.call(forge_target: struct_unspecified_init, attributes: { a: 1, b: 2, c: 3 })
             )
               .to have_attributes(a: 1, b: 2)
           end
-          # :nocov:
+          # simplecov:enable
         end
       end
     end

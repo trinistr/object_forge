@@ -58,9 +58,9 @@ module ObjectForge
     # @!macro pp_support
     def pretty_print_cycle(...)
       # See comment for #pretty_print.
-      # :nocov:
+      # simplecov:disable
       ::Object.instance_method(:pretty_print_cycle).bind_call(self, ...)
-      # :nocov:
+      # simplecov:enable
     end
   end
 end

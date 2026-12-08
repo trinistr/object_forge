@@ -63,12 +63,12 @@ module ObjectForge
           end
         end
       else
-        # :nocov:
+        # simplecov:disable
         # Build struct by using positional arguments to specify member values.
         def build_struct_with_unspecified_keyword_init(forge_target, attributes)
           forge_target.new(*attributes.values_at(*forge_target.members))
         end
-        # :nocov:
+        # simplecov:enable
       end
     end
   end
